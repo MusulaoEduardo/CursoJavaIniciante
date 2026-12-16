@@ -15,6 +15,6 @@ public class Programa07 {
             System.out.println("Nome:"+nome+"| Idade:"+idade);
         }
         info.close();
-
+        System.out.println("[---]");
     }
 }
