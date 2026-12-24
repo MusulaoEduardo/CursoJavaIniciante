@@ -63,9 +63,6 @@ public class Desafio01 {
             sala[linha][coluna]=1;
             return true;
         }
-        if (sala[linha][coluna]==1){
-            return false;
-        }
         return false;
     }
 
